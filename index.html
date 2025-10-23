@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Spelling check</title>
+</head>
+
+<body>
+    <div class="container">
+        <h2>Check your grammer here.</h2>
+        <p>
+            Polish your sentences in seconds. Use Grammarly’s free sentence
+            <br>checker to ensure your writing is clear.
+        </p>
+        <textarea id="textarea" class="textarea" maxlength="150" placeholder="Enter your Text here"></textarea>
+        <button onclick="CopyText()">Copy Me</button>
+        <div class="container_detail">
+            <p>Total character : <span id="Total_count">0</span></p>
+            <p>Remaining character : <span id="Remaining_count">150</span></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
